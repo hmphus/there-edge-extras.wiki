@@ -53,6 +53,7 @@
 | /gray /grey | Use grey text color |
 | /handsfree /hf | Toggle hands free |
 | /happening /hn /now | Open Happening Now page |
+| /help | Open help page |
 | /hide | Hide huds |
 | /high /3 | Use high zoom view |
 | /home | Teleport to your home location |
@@ -102,11 +103,13 @@
 | /standard /0 | Use standard view |
 | /startgate /sg | Take out a start gate while track building (Does not work while in Action Mode) |
 | /status /avman | Open avman status page |
+| /submissions /subs | Open developer management tool |
 | /summon /sm /get | Open summon dialog |
 | /super /4 | Use super zoom view |
 | /tbux /tb | Open Therebucks purchase page |
 | /teal | Use teal text color |
 | /time /t /tt | Say the current time |
+| /tracks | Open track management tool |
 | /undo /goback | Undo last teleport |
 | /unmute | Unmute audio |
 | /url | Open the last URL typed in chat by anyone |
